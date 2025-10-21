@@ -29,8 +29,22 @@ Catalina is based of a standard implementation of Arches 8 using the HERs standa
 - Person
 - Place
 
+## CODOC CRM 
+- CRMarchaeo_v1.4.rdfs.xml
+	
+- CRMdig_v3.2.1.rdfs.xml
+	
+- CRMgeo_v1.2.rdfs.xml
+	
+- CRMinf_v0.7.rdfs.xml
+	
+- CRMsci_v1.2.3.rdfs.xml
+	
+- arches_crm_enhancements.xml
+		
+- cidoc_crm_v6.2.xml
 
-
+- ontology_config.json
 
 ### Installation
 
