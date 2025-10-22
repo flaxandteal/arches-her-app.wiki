@@ -91,6 +91,10 @@ python manage.py packages -o load_package -a arches_her
 npm run build_development
 ```
 
+## Next Steps
+- Investage best way forward regarding translating Maori in Arches (WIP)
+- Get info on how the client wants the read only site to be implemented, wheter its in Arches or Starches
+- Deployment/ infra needs Ironed out
 
 ## More Information/ other relevant Documentation
 
